@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24T21:00:15Z",
+  "lastUpdated": "2026-12-25T04:39:18Z",
   "sources": [
     {
       "name": "fixtures",
-      "status": "warning",
-      "freshness": "last-valid-data",
-      "message": "OpenFootball fetch failed; preserved local fixtures. Error: HTTP Error 503: Backend.max_conn reached"
+      "status": "current",
+      "freshness": "refreshed",
+      "message": "OpenFootball JSON fetched successfully."
     },
     {
       "name": "results",
